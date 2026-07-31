@@ -1,0 +1,13 @@
+6
+ReceiveGoods
+QualityCheck
+Repackage
+LabelItems
+LoadTruck
+DispatchTruck
+5
+ReceiveGoods QualityCheck
+QualityCheck Repackage
+Repackage LabelItems
+LabelItems LoadTruck
+LoadTruck DispatchTruck

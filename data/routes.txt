@@ -1,0 +1,14 @@
+5
+Delhi
+Mumbai
+Pune
+Bangalore
+Chennai
+6
+Delhi Mumbai 400
+Delhi Pune 350
+Mumbai Pune -50
+Pune Bangalore 300
+Bangalore Chennai 200
+Mumbai Chennai 600
+Delhi
